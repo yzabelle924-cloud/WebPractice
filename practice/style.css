@@ -1,0 +1,330 @@
+body{
+    background-color:lightpink;
+}
+h1{
+    color:white;
+}
+p{
+    color:purple;
+}
+#p1{
+    color:rgb(76, 106, 255);
+}
+#p2{
+    color:rgb(192, 31, 255);
+}
+#p3{
+    color:rgb(255, 27, 244);
+}
+#p4{
+    color:rgb(255, 0, 183);
+}
+#p5{
+    color:rgb(255,0,130);
+}
+h1{
+    font-family:verdana, arial;
+}
+p{
+    font-family:"Smokum", "Jim Nightshade", "lucida console", "courier new";
+    font-size:1em;
+    font-weight:bold;
+    font-style:italic;
+}
+h1{
+    border: 3px solid rgb(250,80,250);
+    border-radius:20px;
+}
+p{
+    border-bottom:3px solid rgb(130,50,280);
+    border-top: 3px solid rgb(260,70,150);
+    border-left: 3px dotted rgb(250,100,250);
+    border-right: 3px dotted rgb(250,100,250);
+    
+    border-radius: 10px
+}
+h1{
+    text-shadow:3px 3px 5px pink;
+    
+}
+#box1{
+        width:250px;
+        height:250px;
+        background-color:rgb(130,50,280);
+        box-shadow: 3px 3px 5px;
+        margin: auto;
+}
+#box2{
+        width:250px;
+        height:250px;
+        background-color:rgb(280,50,130);
+        box-shadow: 3px 3px 5px;
+        margin: auto;
+}
+body{
+    margin:0px;
+}
+.box{
+    border: 5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+}
+body{
+    border: 3 px solid;
+    display: flow-root;
+}
+#img1{
+    float: left;
+    margin-right: 10px;
+}
+#img2{
+    float: right;
+    margin-left: 10px;
+}
+div{
+    border: 2px solid;
+    height: 75px;
+    overflow: auto;
+}
+#box1{
+	Width:200px;
+	Height:200px;
+	Background-color: rgb(300,300,300);
+	Position:sticky;
+    top:0px;
+    
+    
+	
+}
+#box2{
+	Width:100px;
+	Height:100px;
+Background-color: rgb(100,0,0);
+Position:static;
+Top:50px;
+left:50px;
+}
+body{
+    background-image:url(Images/Arcane.jpg);
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+    background-size:cover;
+}
+#container{
+    border:2px solid;
+}
+#container p{
+    background-color:yellow;
+}
+a:link{
+    color:rgb(147, 147, 244);
+}
+a:hover{
+    color:rgb(186, 186, 255);
+    font-size:1.1em;
+}
+a:active{
+    color:rgb(76, 76, 147);
+    font-size:1.1em;
+}
+a:visited{
+    color:grey;
+}
+li:hover{
+    background-color:yellow
+}
+li:not(:hover){
+    background-color:grey;
+}
+li:nth-child(3n+1){
+    background-color:yellow
+}
+#greeting{
+    background-color:rgb(184, 184, 246);
+    padding: 10px;
+    display:none;
+}
+#greeting:hover p{
+    display:block;
+}
+h1::first-letter{
+    font-size:2em;
+    font-style:italic;
+}
+p::first-line{
+    background-color:yellow;
+}
+p::selection{
+    color:rgb(2, 244, 34);
+    background-color:rgb(3, 3, 3);
+}
+#fruit li::before{
+    content:"💕";
+}
+#apple::after{
+    content:"🍎";
+}
+#orange::after{
+    content:"🍊";
+}
+#banana::after{
+    content:"🍌";
+}
+.pagination{
+    text-align:center;
+}
+.pagination a{
+    color:white;
+    text-decoration:none;
+    padding:8px 15px;
+    display:inline-block;
+}
+.pagination a.active{
+    background-color:rgb(252, 59, 91);
+    font-weight:bold;
+    border-radius: 5px;
+}
+.pagination a:hover:not(.active){
+    background-color:white;
+    border-radius:5px;
+}
+.dropdown{
+    display:inline-block;
+}
+.dropdown button{
+    background-color:white;
+    color:black;
+    padding: 10px 15px;
+    border: none;
+    cursor:pointer;
+}
+.dropdown a{
+    display: block;
+    color: black;
+    text-decoration:none;
+    padding:10px 15px;
+}
+.dropdown .content{
+    position:absolute;
+    background-color:white;
+    min-width:100px;
+    box-shadow: 2px 2px 5px black;
+}
+.dropdown:hover .content{
+    display:block;
+}
+*{
+	Box-sizing: border-box;
+	
+}
+Body{
+	Margin:0px;
+}
+header{
+	Background-color: white;
+	Text-align: center;
+	padding:25px;
+}
+.navbar{
+	Background-color:black;
+	Height:50px;
+}
+footer{
+	Display:block;
+	clear:both;
+	Background-color: white;
+	Text-align: center;
+	padding:25px;
+}
+@media screen and (max-width:600px){
+	Aside, section, article{
+		width:100%;
+	}
+}
+.container{
+    display:flex;
+    border: 10px solid black;
+    height: 90vh;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    
+}
+.box{
+    width:150px;
+    height:150px;
+    font-size: 8em;
+    text-align:center;
+    border-radius: 15px;
+}
+#box1{
+    background-color:red;
+    align-self:center;
+}
+#box2{
+    background-color:blue;
+}
+#box3{
+    background-color:yellow;
+}
+#box4{
+    background-color:white;
+}
+body{
+    margin: 0;
+}
+img{
+    transform: translateX(100%) rotateZ(100deg) scaleX(2);
+}
+body{
+    background-color:black;
+}
+#boxHi{
+    width: 250px;
+    height: 250px;
+    background-color:aliceblue;
+    font-size:13em;
+    text-align:center;
+    animation-name: slideLeft;
+    animation-duration:2s;
+    animation-iteration-count:infinite;
+    animation-direction:normal;
+    animation-play-state: running;
+    animation-timing-function: ease-in-out;
+}
+@keyframes slideLeft{
+    from{transform: translateX(100%)}
+}
+@keyframes slideRight{
+    to{transform: translateX(300%)}
+}
+@keyframes slideUp{
+    from{transform: translateY(300%)}
+}
+@keyframes slideDown{
+    to{transform: translateY(300%)}
+}
+@keyframes rotate{
+    50%{transform: rotateZ(360deg)}
+}
+@keyframes grow{
+    50%{transform: scale (2,2)}
+}
+@keyframes shrink{
+    50%{transform: scale(0.5,0.5)}
+}
+@keyframes fade{
+    100%{opacity:1}
+}
+@keyframes colorChange{
+    0%{background-color:red}
+    20%{background-color:orange}
+    40%{background-color:yellow}
+    60%{background-color:green}
+    80%{background-color:blue}
+    100%{background-color:blueviolet}    
+}
+@keyframes glow{
+    50%{box-shadow:0px 0px 50px yellow}
+}

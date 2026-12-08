@@ -1,0 +1,27 @@
+body{
+    background-color:rgb(255, 191, 122);
+}
+p{
+    color:orangered;
+}
+h1{
+    color:white;
+}
+.pagination{
+    text-align:center;
+}
+.pagination a{
+    color:white;
+    text-decoration:none;
+    padding:8px 15px;
+    display:inline-block;
+}
+.pagination a.active{
+    background-color:rgb(252, 155, 59);
+    font-weight:bold;
+    border-radius: 5px;
+}
+.pagination a:hover:not(.active){
+    background-color:white;
+    border-radius:5px;
+}
